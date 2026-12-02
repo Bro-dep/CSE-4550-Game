@@ -10,7 +10,10 @@
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/BP_Kart.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Blueprints/BP_SoundKart.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Vehicles/OffroadCar/Materials/M_OffroadCar_Wheel.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Assets/SkyboxCubemap/M_Skybox.uasset"
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Assets/SkyboxCubemap/M_Skybox.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Input/IMC_Default.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/Input/IMC_Kart.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Blueprints/Kart/BP_HoverKart.uasset"
 			]
 		}
 	]

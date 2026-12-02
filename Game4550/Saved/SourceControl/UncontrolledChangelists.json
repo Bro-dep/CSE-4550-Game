@@ -5,6 +5,7 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+<<<<<<< HEAD
 				"E:/Stored Files/School/Software Engineering/Test/CSE-4550-Game/Game4550/Content/Maps/MapDeco/M_PowerCrystal.uasset",
 				"E:/Stored Files/School/Software Engineering/Test/CSE-4550-Game/Game4550/Content/Maps/MapDeco/BP_PowerCrystal.uasset",
 				"E:/Stored Files/School/Software Engineering/Test/CSE-4550-Game/Game4550/Content/Maps/L_WindingTrack.umap",
@@ -173,6 +174,18 @@
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleBasic/8/43/0HVXJR239K8CDCSDYMACJY.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleBasic/7/C6/ZVTDWCY57Y1K54N4TJELBB.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/L_WindingTrack.umap"
+=======
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/Track2.umap",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/track2Model.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/BP_Kart.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Blueprints/BP_SoundKart.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Vehicles/OffroadCar/Materials/M_OffroadCar_Wheel.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Assets/SkyboxCubemap/M_Skybox.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Input/IMC_Default.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/Input/IMC_Kart.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Blueprints/Kart/BP_HoverKart.uasset",
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Input/Kart/IMC_Kart.uasset"
+>>>>>>> 183c54b93adb0c46429cafb0dc2abcd738bc19b4
 			]
 		}
 	]

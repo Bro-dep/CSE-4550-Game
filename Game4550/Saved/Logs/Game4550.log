@@ -2787,3 +2787,74 @@ FPackageName: Skipped package /Game/Kart/Input/IA_Kart_Steer has a valid, mounte
 [2026.12.02-05.01.04:112][122]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
 [2026.12.02-05.01.04:112][122]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
 [2026.12.02-05.01.04:179][122]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2026.12.02-05.01.37:825][342]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2026.12.02-05.01.37:867][342]LogStall: Shutdown...
+[2026.12.02-05.01.37:871][342]LogStall: Shutdown complete.
+[2026.12.02-05.01.37:882][342]LogSlate: Window 'Game4550 - Unreal Editor' being destroyed
+[2026.12.02-05.01.38:053][342]Cmd: QUIT_EDITOR
+[2026.12.02-05.01.38:054][343]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.02-05.01.38:060][343]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.02-05.01.38:060][343]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.02-05.01.38:060][343]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.02-05.01.38:064][343]LogWorld: UWorld::CleanupWorld for Track2, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-05.01.38:064][343]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-05.01.38:065][343]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.12.02-05.01.38:075][343]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.02-05.01.38:092][343]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.02-05.01.38:099][343]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-05.01.38:099][343]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-05.01.38:104][343]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-05.01.38:104][343]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-05.01.38:110][343]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.02-05.01.38:113][343]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.02-05.01.38:246][343]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.12.02-05.01.38:246][343]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.02-05.01.38:246][343]LogAudio: Display: Audio Device unregistered from world 'Track2'.
+[2026.12.02-05.01.38:246][343]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.02-05.01.38:246][343]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.12.02-05.01.38:258][343]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.02-05.01.38:269][343]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.02-05.01.38:269][343]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.02-05.01.38:348][343]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.12.02-05.01.38:359][343]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.02-05.01.38:361][343]LogExit: Preparing to exit.
+[2026.12.02-05.01.38:550][343]LogUObjectHash: Compacting FUObjectHashTables data took   1.89ms
+[2026.12.02-05.01.38:582][343]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.02-05.01.39:118][343]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.02-05.01.39:118][343]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.02-05.01.39:120][343]LogEditorDataStorage: Deinitializing
+[2026.12.02-05.01.39:121][343]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.12.02-05.01.39:121][343]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.12.02-05.01.39:121][343]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.12.02-05.01.39:121][343]LogEditorDataStorage: Resetting TEDS Core.
+[2026.12.02-05.01.39:121][343]LogEditorDataStorage: Reset TEDS Core.
+[2026.12.02-05.01.39:121][343]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.12.02-05.01.39:292][343]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.02-05.01.39:303][343]LogExit: Editor shut down
+[2026.12.02-05.01.39:305][343]LogExit: Transaction tracking system shut down
+[2026.12.02-05.01.39:362][343]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.02-05.01.39:362][343]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.02-05.01.39:367][343]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.02-05.01.39:367][343]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.02-05.01.39:465][343]LogExit: Object subsystem successfully closed.
+[2026.12.02-05.01.39:535][343]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.12.02-05.01.39:603][343]LogObjectProfiler: Shutdown
+[2026.12.02-05.01.39:603][343]LogMemoryProfiler: Shutdown
+[2026.12.02-05.01.39:603][343]LogNetworkingProfiler: Shutdown
+[2026.12.02-05.01.39:603][343]LogLoadingProfiler: Shutdown
+[2026.12.02-05.01.39:603][343]LogTimingProfiler: Shutdown
+[2026.12.02-05.01.39:604][343]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.02-05.01.39:604][343]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.02-05.01.39:604][343]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.12.02-05.01.39:604][343]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.12.02-05.01.39:604][343]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.12.02-05.01.39:864][343]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.02-05.01.39:869][343]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.02-05.01.39:869][343]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BD4DFECE3-4515-93EA-A304-64A37C043D4D%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.2-56702186%2B%2B%2BUE5%2BRelease-5.8&UserID=9d79f8364ada9f47307973b1894febc6%7C9b7789d80f8a47448140e811859723bc%7C7e5fe026-5cdb-4968-a53c-6ef2ead8256a&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.02-05.01.40:407][343]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.02-05.01.40:413][343]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.02-05.01.40:413][343]RenderDocPlugin: plugin has been unloaded.
+[2026.12.02-05.01.40:415][343]LogPakFile: Destroying PakPlatformFile
+[2026.12.02-05.01.40:631][343]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.02-05.01.40:681][343]LogExit: Exiting.
+[2026.12.02-05.01.40:698][343]Log file closed, 12/01/26 21:01:40

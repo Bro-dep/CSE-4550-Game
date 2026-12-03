@@ -5,6 +5,12 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/Variant_TT_With_Checkpoints/Framework/TT_RacingGame.uasset",
+				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/Widgets/WBP_RaceResult.uasset",
+				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/Widgets/WBP_lapCount.uasset",
+				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/Variant_TT_With_Checkpoints/Blueprints/TT_CheckPoint.uasset",
+				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/Widgets/WBP_OptionsMenu.uasset",
+				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/WBP_RaceResult.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/Track2.umap",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/track2Model.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/BP_Kart.uasset",

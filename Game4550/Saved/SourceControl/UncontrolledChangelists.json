@@ -9,6 +9,9 @@
 				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Powerups/BPI_PowerupReceiver.uasset",
 				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Powerups/BP_PowerCrystal.uasset",
 				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Blueprints/Kart/BP_HoverKart.uasset",
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/UI/Widgets/WBP_MainMenu.uasset",
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Blueprints/GameModes/GM_MainMenu.uasset",
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/UI/Widgets/WBP_LevelSelect.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine.uasset"
 			]
 		}

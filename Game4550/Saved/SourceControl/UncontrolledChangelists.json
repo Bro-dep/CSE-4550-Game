@@ -5,6 +5,10 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Maps/L_WindingTrack.umap",
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Powerups/BPI_PowerupReceiver.uasset",
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Powerups/BP_PowerCrystal.uasset",
+				"E:/Stored Files/GitHub Repositories/CSE-4550-Game/Main-Merged-2/Game4550/Content/Blueprints/Kart/BP_HoverKart.uasset",
 				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine.uasset"
 			]
 		}

@@ -5,56 +5,7 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"C:/Users/Alli/Documents/GitHub/CSE-4550-Game/Game4550/Content/Audio/SFX/collision.uasset",
-				"C:/Users/Alli/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/PalmTree.uasset",
-				"C:/Users/Alli/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/PalmTree1.uasset",
-				"C:/Users/Alli/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/PalmTree2.uasset",
-				"C:/Users/Alli/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/RockForm1.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/Track2.umap",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/track2Model.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/BP_Kart.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Blueprints/BP_SoundKart.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Vehicles/OffroadCar/Materials/M_OffroadCar_Wheel.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Assets/SkyboxCubemap/M_Skybox.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Input/IMC_Default.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/Input/IMC_Kart.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Blueprints/Kart/BP_HoverKart.uasset",
-<<<<<<< HEAD
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/LineMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/SideMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/TrackMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/TrackOutterMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/L_WindingTrack.umap",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLineMaterial1.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinshLineMaterial2.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLineMaterial3.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLineMaterial4.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLineMaterial5.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine/FinishLineMaterial1.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine/FinishLineMaterial3.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine/FinishLineMaterial4.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine/FinishLineMaterial5.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine/FinshLineMaterial2.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/PalmTree.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/RockForm1.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/TirePile1.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/TireWall1.uasset"
-=======
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Input/Kart/IMC_Kart.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/MonkeMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/BodyMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/Body2Material.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/CarPrototype.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/SilverMaterial.uasset",
-				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Kart/WhiteMaterial.uasset",
-				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/Variant_TT_With_Checkpoints/Framework/TT_RacingGame.uasset",
-				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/Widgets/WBP_RaceResult.uasset",
-				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/Widgets/WBP_lapCount.uasset",
-				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/Variant_TT_With_Checkpoints/Blueprints/TT_CheckPoint.uasset",
-				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/Widgets/WBP_OptionsMenu.uasset",
-				"C:/Users/Gerad/Downloads/CSE-4550-Game (1)/CSE-4550-Game/Game4550/Content/UI/WBP_RaceResult.uasset"
->>>>>>> GerBranch3
+				"C:/Users/miner/Documents/GitHub/CSE-4550-Game/Game4550/Content/Maps/MapDeco/FinishLine.uasset"
 			]
 		}
 	]

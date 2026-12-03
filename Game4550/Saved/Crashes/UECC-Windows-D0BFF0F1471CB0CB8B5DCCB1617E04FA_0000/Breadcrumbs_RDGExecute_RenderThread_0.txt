@@ -1,0 +1,5 @@
+Breadcrumbs 'RDGExecute_RenderThread'
+ - ComputeDiffuseIrradiance
+ - FilterReflectionEnvironment
+ - RenderGraphExecute - 
+ - Frame 3760

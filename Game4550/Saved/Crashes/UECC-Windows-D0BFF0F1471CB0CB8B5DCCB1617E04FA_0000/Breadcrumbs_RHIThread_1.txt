@@ -1,0 +1,7 @@
+Breadcrumbs 'RHIThread'
+ - AccumulateDiffuseIrradiance
+ - Coefficient 3
+ - ComputeDiffuseIrradiance
+ - FilterReflectionEnvironment
+ - RenderGraphExecute - 
+ - Frame 3760
